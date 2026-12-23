@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لا تغش — لعبة الأسئلة الخليجية</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+      background: linear-gradient(160deg, #102463 0%, #07101f 100%);
+      color: #f5f1e8;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 520px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(226, 193, 122, 0.28);
+      border-radius: 28px;
+      padding: 36px 28px;
+      text-align: center;
+      backdrop-filter: blur(12px);
+    }
+    .icon {
+      width: 112px;
+      height: 112px;
+      border-radius: 26px;
+      margin-bottom: 18px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+      font-weight: 800;
+      color: #e2c17a;
+    }
+    p {
+      margin: 0 0 22px;
+      font-size: 15px;
+      line-height: 1.8;
+      color: rgba(245, 241, 232, 0.86);
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+    .badge {
+      background: rgba(226, 193, 122, 0.14);
+      color: #e2c17a;
+      border: 1px solid rgba(226, 193, 122, 0.26);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .links {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    a {
+      color: #091731;
+      background: linear-gradient(135deg, #e8ca89, #c9a04e);
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    a.secondary {
+      color: #f5f1e8;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    footer {
+      margin-top: 22px;
+      font-size: 12px;
+      color: rgba(245, 241, 232, 0.55);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img class="icon" src="./icon.png" alt="لا تغش" />
+    <h1>لا تغش</h1>
+    <p>
+      لعبة أسئلة ثقافية خليجية للّعب الفردي فقط وبدون أي تسجيل دخول.
+      اختر فئتك واصعد سلّم المليون عبر 12 مرحلة مع محطتي أمان ووسائل المساعدة الكلاسيكية.
+    </p>
+    <div class="badges">
+      <span class="badge">10 فئات متنوعة</span>
+      <span class="badge">130 سؤالاً</span>
+      <span class="badge">لعب فردي بدون تسجيل</span>
+      <span class="badge">دول الخليج الست</span>
+    </div>
+    <div class="links">
+      <a href="./privacy.html">سياسة الخصوصية · Privacy Policy</a>
+      <a class="secondary" href="./app-ads.txt">app-ads.txt</a>
+    </div>
+    <footer>© 2026 تطبيق لا تغش · La Taghesh</footer>
+  </main>
+</body>
+</html>
